@@ -1,0 +1,29 @@
+{
+  "name": "key-vault-prototype",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 1420 --strictPort",
+    "demo": "vite --mode demo --host 127.0.0.1 --port 1420 --strictPort",
+    "build": "vite build",
+    "tauri": "tauri",
+    "test": "node --test",
+    "build:preview": "vite build --mode demo --outDir demo-dist"
+  },
+  "dependencies": {
+    "@radix-ui/react-dialog": "^1.3.6",
+    "@radix-ui/react-slot": "^1.5.4",
+    "@tauri-apps/api": "^2.0.0",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.94.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "tailwind-merge": "^3.7.3"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0",
+    "vite": "^7.0.0"
+  }
+}

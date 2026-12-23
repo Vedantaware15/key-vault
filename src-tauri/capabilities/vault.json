@@ -1,0 +1,7 @@
+{
+  "identifier": "vault",
+  "description": "Only the local main window can invoke scoped vault commands.",
+  "windows": ["main"],
+  "local": true,
+  "permissions": ["allow-list-keys", "allow-save-key", "allow-copy-key", "allow-delete-key"]
+}
